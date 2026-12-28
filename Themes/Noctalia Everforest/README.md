@@ -6,21 +6,13 @@
 
 ![Полноэкранный плеер](image.png)
 
-### Коллекция
+### Плейлист
 
-![Коллекция](screenshots/collection.png)
+![Плейлист](screenshots/playlist.png)
 
 ### Поиск
 
 ![Поиск](screenshots/search.png)
-
-### Главная
-
-![Главная](screenshots/main.png)
-
-### Моя волна
-
-![Моя волна](screenshots/vibe.png)
 
 ## Что меняется
 
