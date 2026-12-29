@@ -19,3 +19,6 @@
 [submodule "Addons/CustomFonts"]
 	path = Addons/CustomFonts
 	url = https://github.com/dieughh/CustomFonts
+[submodule "Themes/Noctalia Everforest"]
+	path = Themes/Noctalia Everforest
+	url = https://github.com/Gentlen0te/Noctalia-Everforest
